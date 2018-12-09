@@ -1,0 +1,1 @@
+Can be found at https://github.com/nicholas-2/steem-transact/wiki
