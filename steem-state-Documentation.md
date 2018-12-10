@@ -53,11 +53,20 @@ processor.stop(function() {
   process.exit();
 });
 ```
+The above code would be used in the event that the user wished to close the program.
 <br/><br/><br/>
 
 ### `.isStreaming`
 Returns whether the client is up to date (streaming new blocks, not old ones). true return value = streaming new blocks.
 
+
+<br/><br/><br/>
+
+### `.onStreamingStart`
+Subscribes to an event that is called when the processor is processing blocks at real-time. Useful to display info to the user to tell them that they are viewing new operations at real time.
+
+#### Arguments:
+`callback`: The function to call when the processor is processing blocks at real-time. `callback` will be called with no arguments.
 
 <br/><br/><br/>
 
