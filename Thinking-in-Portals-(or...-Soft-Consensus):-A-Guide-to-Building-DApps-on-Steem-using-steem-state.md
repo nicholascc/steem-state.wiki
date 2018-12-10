@@ -1,1 +1,1 @@
-[placeholder]
+This is a placeholder for a longer article I will write in the future. Below are a list of things to keep in mind while building soft-consensus DApps using `steem-state`.
