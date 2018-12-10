@@ -42,6 +42,25 @@ The `start` function starts the processor and it starts reading from blocks star
 
 <br/><br/><br/>
 
+### `.stop`
+The `stop` function stops the processor cleanly then calls the callback. Always use this function to exit, not just `process.exit()`. 
+#### Arguments:
+`callback`: Called after a successful exit.
+
+#### Example use:
+```
+processor.stop(function() {
+  process.exit();
+});
+```
+<br/><br/><br/>
+
+### `.isStreaming`
+Returns whether the client is up to date (streaming new blocks, not old ones). true return value = streaming new blocks.
+
+
+<br/><br/><br/>
+
 ### `.getCurrentBlockNumber`
 Returns the last block number processed by the processor.
 
