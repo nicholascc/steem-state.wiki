@@ -6,4 +6,6 @@ This is a placeholder for a longer article I will write in the future. Below are
 
 3. Handle invalid operations without crashing! Invalid transactions *will* be created, either by malicious attackers, or simply by some sort of broken code. Your nodes should be able to handle invalid transactions without crashing and causing even bigger problems.
 
+4. Never use floating points! Floating point numbers are calculated differently on different computers, and therefore can result in a loss of consensus. Only ever use integers for numbers (in javascript, since there is no integer variable, simply check for every number in a transaction being an integer).
+
 Like I said, more will be added in the future and each of these points will be elaborated on.
