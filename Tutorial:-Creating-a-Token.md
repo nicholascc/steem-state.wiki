@@ -286,7 +286,7 @@ function startApp(dynamicGlobalProperties) {
 }
 client.database.getDynamicGlobalProperties().then(startApp);
 ```
-If you run this, you should be able to send tokens using the Steem blockchain (be patient, it might take a few seconds). Congratulations! You have successfully created a token on the Steem blockchain! (as far as I know, you will be one of the first people to do this; I only recently did it on December 10th 2018!).
+If you run this, you should be able to send tokens using the Steem blockchain (be patient, it might take a few seconds). Congratulations! You have successfully created a token on the Steem blockchain!
 
 But our token has some problems, and I think the best way to illustrate them is with a diagram.
 
