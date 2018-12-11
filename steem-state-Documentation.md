@@ -71,6 +71,6 @@ Subscribes to an event that is called when the processor is processing blocks at
 <br/><br/><br/>
 
 ### `.getCurrentBlockNumber`
-Returns the last block number processed by the processor.
+Returns the **_next_** block number processed by the processor.
 
 
