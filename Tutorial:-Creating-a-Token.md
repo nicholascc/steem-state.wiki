@@ -59,10 +59,10 @@ var client = new steem.Client('https://api.steemit.com');
 
 client.database.getDynamicGlobalProperties().then(startApp);
 ```
-Let's declare the `startApp` function, taking in the previous dynamic global properties and start an empty state processor (we'll fill it in later), where our prefix is `first_steem_token_`. You can set it to be whatever you want, just make sure the prefix is unique to your DApp.
+Let's declare the `startApp` function, taking in the previous dynamic global properties and start an empty state processor (we'll fill it in later), where our prefix is `first_steem_token_`. You can set it to be whatever you want, just make sure the prefix is unique to your DApp. Also, we set the block streaming mode to 'irreversible', which will take more time to confirm each block but will be fully secure.
 ```
 function startApp(dynamicGlobalProperties) {
-  var processor = steemState(client, steem, dynamicGlobalProperties.head_block_number, 10, 'first_steem_token_');
+  var processor = steemState(client, steem, dynamicGlobalProperties.head_block_number, 10, 'first_steem_token_', 'irreversible');
   processor.start();
 }
 ```
