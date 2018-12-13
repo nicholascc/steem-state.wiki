@@ -17,6 +17,8 @@ The `steem-state` package exports this function, which returns a state processor
 
 `prefix`: A string at the beginning of each operation id; used to show which DApp a transaction is for. An example would be SteemMonster's `sm_` prefix.
 
+`mode`: A string representing the block streaming mode: can be either `latest` or `irreversible`.
+
 <br/><br/><br/>
 
 ### `.on`
