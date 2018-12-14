@@ -22,12 +22,22 @@ The `steem-state` package exports this function, which returns a state processor
 <br/><br/><br/>
 
 ### `.on`
-The `on` function tells the processor a function to call when a certain operation id is read.
+The `on` function tells the processor a function to call when a certain `custom_json` operation id is read.
 
 #### Arguments:
 `operationId`: The operation id to use. Will be combined with the prefix to form the full operation id to look for.
 
 `callback`: The function to call when an operation of `operationId` is found. The callback will be called with arguments `(json, from)` where `json` is the operation's json data and `from` is the operation's creator.
+
+<br/><br/><br/>
+
+### `.onOperation`
+The `on` function tells the processor a function to call when a certain operation type is read. Useful for streaming STEEM transfers, posts, votes, etc.
+
+#### Arguments:
+`type`: The type of operation to stream. Could be (but not limited to) `vote`, `comment`.
+
+`callback`: The function to call when an operation of `type` is found. The callback will be called with arguments `(json)` where `json` is the operation's json data.
 
 <br/><br/><br/>
 
