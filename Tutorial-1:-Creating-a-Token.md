@@ -508,6 +508,8 @@ A few things to add to this project:
 
 Read the [guide on considerations while building soft-consensus DApps](https://github.com/nicholas-2/steem-state/wiki/Thinking-in-Portals-(or...-Soft-Consensus):-A-Guide-to-Building-DApps-on-Steem-using-steem-state), then go ahead and build the next killer DApp on the Steem blockchain!!!
 
+Tutorial 2 [here](https://github.com/nicholas-2/steem-state/wiki/Tutorial-2:-Adding-to-the-Token) includes information about newer features, storing state in a file, and builds upon the token to create an SMT.
+
 #### Proof of Work Done
 https://gist.github.com/nicholas-2/5f8309f191a1c61e13fc9e876f8cada5
 
