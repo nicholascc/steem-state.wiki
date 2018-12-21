@@ -698,3 +698,5 @@ Now you have all the tools you need to begin building DApps using `steem-state`!
 
 #### Proof of Work Done
 https://gist.github.com/nicholas-2/7235f47beac7217e4f432c6558c6474b
+
+*From a Steem post by @shredz7 on Steem*
