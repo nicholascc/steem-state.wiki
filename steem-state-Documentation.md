@@ -29,8 +29,6 @@ The `on` function tells the processor a function to call when a certain `custom_
 
 `callback`: The function to call when an operation of `operationId` is found. The callback will be called with arguments `(json, from)` where `json` is the operation's json data and `from` is the operation's creator.
 
-`version`: The version number to apply this event to. See `addVersion()` for more details. Not required; default is 0.
-
 <br/><br/><br/>
 
 ### `.onNoPrefix`
@@ -41,8 +39,6 @@ The `onNoPrefix` function tells the processor a function to call when a certain 
 
 `callback`: The function to call when an operation of `operationId` is found. The callback will be called with arguments `(json, from)` where `json` is the operation's json data and `from` is the operation's creator.
 
-`version`: The version number to apply this event to. See `addVersion()` for more details. Not required; default is 0.
-
 <br/><br/><br/>
 
 ### `.onOperation`
@@ -52,8 +48,6 @@ The `onOperation` function tells the processor a function to call when a certain
 `type`: The type of operation to stream. Could be (but not limited to) `vote`, `comment`.
 
 `callback`: The function to call when an operation of `type` is found. The callback will be called with arguments `(json)` where `json` is the operation's json data.
-
-`version`: The version number to apply this event to. See `addVersion()` for more details. Not required; default is 0.
 
 <br/><br/><br/>
 
@@ -100,11 +94,4 @@ Subscribes to an event that is called when the processor is processing blocks at
 
 ### `.getCurrentBlockNumber`
 Returns the **_next_** block number processed by the processor.
-
-### `.addVersion`
-Adds a new version number. Versions in steem-state basically allow each operation to call *different* events based on what block number it is. This adds a new version, starting with version 1 (version 0 is already set to be block 0). This is similar to how updates work with Steem (as hard forks) e.g. If your project has already been deployed to the public but you want to update an operation, you can preserve the original operation code but add a second `.on` call using a different value for version. Then you can use the `.addVersion` function to say that the new code should be used after a certain block.
-
-#### Arguments:
-`blocknum`: The block number to switch to the new version on.
-
 
