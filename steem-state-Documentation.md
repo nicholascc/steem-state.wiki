@@ -29,6 +29,8 @@ The `on` function tells the processor a function to call when a certain `custom_
 
 `callback`: The function to call when an operation of `operationId` is found. The callback will be called with arguments `(json, from)` where `json` is the operation's json data and `from` is the operation's creator.
 
+Note for `.on` and all similar functions: the JSON object returned also has two extra properties: `tx_id` and `block_num` which tell the transaction id and block number respectively.
+
 <br/><br/><br/>
 
 ### `.onNoPrefix`
